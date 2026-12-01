@@ -1,0 +1,16 @@
+[project]
+name = "samu-dispatch"
+version = "1.0.0"
+description = "Despacho inteligente de ambulâncias - Projeto A3 de Estruturas de Dados e Análise de Algoritmos"
+requires-python = ">=3.10"
+dependencies = []  # somente biblioteca padrão
+
+[project.scripts]
+samu = "samu.cli.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["samu*"]
